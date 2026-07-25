@@ -5,7 +5,7 @@ This directory is a staging export for an Obsidian community-plugin repository r
 Required next steps:
 
 1. push this directory into a dedicated repository
-2. tag a release matching `0.0.1`
+2. tag a release matching `0.0.3`
 3. attach release assets:
    - `main.js`
    - `manifest.json`
