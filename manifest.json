@@ -1,7 +1,7 @@
 {
   "id": "lw2-obsidian",
   "name": "LLM-Wiki Obsidian",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "minAppVersion": "1.7.2",
   "description": "Desktop-only Obsidian shell for the LLM-Wiki Claude workflow.",
   "author": "LLM-Wiki",
